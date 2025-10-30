@@ -1,0 +1,116 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fuente y fondo general */
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: #568365;
+    color: #1a1616;
+    line-height: 1.6;
+    padding: 40px;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #a01919;
+    padding: 80px;
+    border-radius: 80px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    margin-bottom: 150px;
+    color: #262823;
+    margin-top: 15px;
+}
+
+/* Botones para ejecutar ejercicios
+button {
+    display:block;  
+    justify-content: center;
+    align-items: center;
+    width: 15%;
+    margin: 10px 0;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #d8dfd7;
+    color: #140d0d;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+} */
+
+/* Botones para ejecutar ejercicios */
+button {
+    display: block;
+    /* Asegura que el botón ocupe toda la línea */
+    margin: 10px auto;
+    /* Centrado horizontal con margen vertical */
+    padding: 12px 24px;
+    /* Espaciado interno más equilibrado */
+    width: fit-content;
+    /* El ancho se adapta al contenido */
+    font-size: 16px;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    /* Fuente minimalista */
+    background-color: #d8dfd7;
+    color: #366ba0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* Transición suave para varios cambios */
+}
+
+/* Efecto dinámico al pasar el mouse */
+button:hover {
+    background-color: #c0c8bf;
+    transform: scale(1.05);
+    /* Efecto de zoom sutil */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* Sombra ligera */
+}
+
+button:hover {
+    background-color: #2e475f;
+}
+
+/* Área de resultados */
+#resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #ecf0f1;
+    border-left: 4px solid #49db69;
+    border-radius: 8px;
+    font-size: 16px;
+    min-height: 50px;
+}
+
+/* Etiquetas y campos */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    color: #77e41d;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #a22020;
+    border-radius: 6px;
+    font-size: 15px;
+    text-align: center;
+}
